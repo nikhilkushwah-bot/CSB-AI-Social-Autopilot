@@ -1,0 +1,53 @@
+{
+  "run_id": "YYYYMMDD-topic-slug",
+  "topic": "",
+  "audience": "",
+  "language": "Hindi/Hinglish",
+  "sources": [
+    {
+      "url": "",
+      "published_or_checked_date": "",
+      "claim_supported": ""
+    }
+  ],
+  "hook": "",
+  "voiceover_script": "",
+  "scenes": [
+    {
+      "duration_seconds": 5,
+      "visual_prompt": "",
+      "onscreen_text": "",
+      "voiceover": "",
+      "sound_notes": ""
+    }
+  ],
+  "render": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "format": "mp4",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  },
+  "instagram": {
+    "caption": "",
+    "hashtags": []
+  },
+  "youtube": {
+    "title": "",
+    "description": "",
+    "tags": []
+  },
+  "qa": {
+    "facts": "PENDING",
+    "spelling": "PENDING",
+    "audio_rights": "PENDING",
+    "crop": "PENDING",
+    "subtitle_sync": "PENDING",
+    "duplicate_check": "PENDING"
+  },
+  "status": "BLOCKED",
+  "blockers": [
+    "Connect media generation, rendering, storage, and publishing integrations"
+  ]
+}

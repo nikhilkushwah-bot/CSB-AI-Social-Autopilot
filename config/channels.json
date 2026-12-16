@@ -1,0 +1,25 @@
+{
+  "brand_system": "one central workflow; separate channel identity and credentials",
+  "instagram": {
+    "display_name": "Crazy Star Boy",
+    "handle": "@crazy_star_boy001",
+    "profile_url": "https://www.instagram.com/crazy_star_boy001/",
+    "account_type": "Creator",
+    "target": "Instagram Reels"
+  },
+  "youtube": {
+    "display_name": "StarX Zone",
+    "handle": "@starx_zone",
+    "channel_url": "https://youtube.com/@starx_zone",
+    "target": "YouTube Shorts"
+  },
+  "defaults": {
+    "language": "Hindi/Hinglish",
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "container": "mp4",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "budget_goal": "₹0 where possible; respect free-tier quotas"
+  }
+}

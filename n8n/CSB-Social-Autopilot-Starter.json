@@ -1,0 +1,108 @@
+{
+  "name": "CSB Social Autopilot - Starter (not live until configured)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "triggerAtHour": 10
+            }
+          ]
+        }
+      },
+      "id": "csb-schedule",
+      "name": "Daily Schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        200,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "keepOnlySet": true,
+        "values": {
+          "string": [
+            {
+              "name": "brand",
+              "value": "CSB"
+            },
+            {
+              "name": "instagram_handle",
+              "value": "@crazy_star_boy001"
+            },
+            {
+              "name": "youtube_handle",
+              "value": "@starx_zone"
+            },
+            {
+              "name": "language",
+              "value": "Hindi/Hinglish"
+            },
+            {
+              "name": "status",
+              "value": "BLOCKED - integrations not configured"
+            }
+          ]
+        }
+      },
+      "id": "csb-config",
+      "name": "Load Channel Config",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        420,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{json: {status: 'BLOCKED', message: 'Connect a research API and an AI model node here. Do not enable publishing yet.', instagram: $json.instagram_handle, youtube: $json.youtube_handle, next_steps: ['Research API', 'LLM script node', 'video generation provider', 'render service', 'storage', 'Meta publishing API', 'YouTube OAuth upload']}}];"
+      },
+      "id": "csb-blocked",
+      "name": "Integration Checklist (safe placeholder)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Daily Schedule": {
+      "main": [
+        [
+          {
+            "node": "Load Channel Config",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Load Channel Config": {
+      "main": [
+        [
+          {
+            "node": "Integration Checklist (safe placeholder)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "csb-starter-v1",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
